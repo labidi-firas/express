@@ -1,0 +1,62 @@
+# Git Setup and First Commit Guide
+
+## Step 1: Initialize Git Repository
+git init
+
+## Step 2: Create .gitignore file
+# (This will be created in next step)
+
+## Step 3: Configure Git (if not done already)
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+
+## Step 4: Check Git Status
+git status
+
+## Step 5: Add all files to staging
+git add .
+
+## Step 6: Create first commit
+git commit -m "Initial commit: CRUD API with Express and MongoDB"
+
+## Step 7: Create repository on GitHub
+# Go to https://github.com and create a new repository
+# Copy the repository URL
+
+## Step 8: Add remote repository
+git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+
+## Step 9: Verify remote
+git remote -v
+
+## Step 10: Push to GitHub (first time)
+git branch -M main
+git push -u origin main
+
+## Step 11: For subsequent pushes
+git add .
+git commit -m "Your commit message"
+git push
+
+## Useful Git Commands:
+# Check current branch
+git branch
+
+# Create and switch to new branch
+git checkout -b branch-name
+
+# Switch branches
+git checkout branch-name
+
+# Pull latest changes
+git pull origin main
+
+# View commit history
+git log
+
+# View changes
+git diff
+
+## Troubleshooting:
+# If you get authentication error, use Personal Access Token instead of password
+# Generate token at: https://github.com/settings/tokens
